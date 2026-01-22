@@ -1,0 +1,7 @@
+{
+  "name": "Copy of WooStory Social Sharer",
+  "description": "A professional tool for WooCommerce store owners to generate stunning social media stories and share products with custom captions using Gemini AI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
